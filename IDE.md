@@ -3,7 +3,8 @@ Here you will find everything related to developer tools useful for the project.
 
 # Visual Studio Code
 Visual Studio Code is a source-code editor developed by Microsoft for Windows, Linux and macOS. It includes support for debugging, embedded Git control and GitHub, syntax highlighting, intelligent code completion, snippets, and code refactoring. [Wikipedia](https://en.wikipedia.org/wiki/Visual_Studio_Code)
-[Download](https://code.visualstudio.com/)
+
+[Download Visual Studio Code](https://code.visualstudio.com/)
 
 ## Recommended Plugins
 * C# and .Net platform
